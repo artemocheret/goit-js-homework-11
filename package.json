@@ -1,0 +1,25 @@
+{
+  "name": "goit-js-homework-11",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/artemocheret/goit-js-homework-11#readme",
+  "bugs": {
+    "url": "https://github.com/artemocheret/goit-js-homework-11/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artemocheret/goit-js-homework-11.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url ./",
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "parcel": "^2.16.4"
+  }
+}
