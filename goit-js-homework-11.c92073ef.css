@@ -1,0 +1,12 @@
+#animation-box {
+  background-color: #6495ed;
+  width: 50px;
+  height: 50px;
+  margin-top: 30px;
+  transition: transform .5s linear;
+}
+
+.active {
+  background-color: #000;
+}
+/*# sourceMappingURL=goit-js-homework-11.c92073ef.css.map */
